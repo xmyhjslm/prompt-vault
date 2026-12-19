@@ -1,0 +1,20 @@
+# 系统与缓存
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# 本地临时草稿
+*.draft.md
+*.tmp
+.scratch/
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Node / Python 缓存（如有）
+node_modules/
+__pycache__/
+*.pyc
